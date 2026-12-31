@@ -21,9 +21,9 @@ export function Logo({ className, showWordmark = true, light = false }: LogoProp
         <svg viewBox="0 0 64 64" className="h-11 w-11" aria-hidden="true">
           <defs>
             <linearGradient id="sb-gold" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#e3b357" />
-              <stop offset="45%" stopColor="#cda043" />
-              <stop offset="100%" stopColor="#8f6a2c" />
+              <stop offset="0%" stopColor="#d8b677" />
+              <stop offset="45%" stopColor="#c9a15e" />
+              <stop offset="100%" stopColor="#8a6b32" />
             </linearGradient>
           </defs>
           <rect

@@ -99,7 +99,7 @@ export function CategoryStrip({ categories, products }: CategoryStripProps) {
                 href={c.href}
                 className={`group relative flex h-full min-h-[260px] flex-col justify-end overflow-hidden rounded-2xl border border-sand-200/70 bg-gradient-to-br p-8 shadow-soft transition-all duration-500 hover:-translate-y-1.5 hover:shadow-soft-lg ${c.grad}`}
               >
-                <div className="absolute inset-0 opacity-60" style={{ backgroundImage: 'radial-gradient(circle at 85% 15%, rgba(205,160,67,0.25), transparent 55%)' }} />
+                <div className="absolute inset-0 opacity-60" style={{ backgroundImage: 'radial-gradient(circle at 85% 15%, rgba(201,161,94,0.28), transparent 55%)' }} />
                 <div className="relative">
                   <span className="font-sans text-[11px] uppercase tracking-ultra text-gold-700">The Edit</span>
                   <h3 className="mt-3 font-serif text-3xl text-charcoal-800">{c.name}</h3>

@@ -40,11 +40,22 @@ npm run build && npm run start   # production
 
 ### Admin Dashboard
 
-- Location: **`/admin`**
-- Default password (development): **`sheikh2026`**
-- Configure with the `ADMIN_PASSWORD` environment variable (see `.env.example`).
-- All admin actions (product/order/category changes) are authenticated via signed
-  session cookies and are reflected live on the storefront.
+**How to log in (procedure):**
+
+1. Open the running website in your browser.
+2. Go to the **Admin Dashboard** link in the footer, or visit **`/admin`** directly
+   (e.g. `http://localhost:3000/admin`).
+3. You will be redirected to the sign-in page — enter the admin password and press
+   **Sign In**.
+4. Default development password: **`sheikh2026`** (configure your own via the
+   `ADMIN_PASSWORD` variable in `.env`, then restart the server).
+5. From the dashboard you can manage **Products** (add / edit / upload images /
+   update prices / toggle featured), **Orders** (view customer info, update order
+   status), and **Categories**. Every change appears live on the storefront.
+
+- All admin actions are authenticated via signed session cookies and are
+  reflected live on the storefront.
+- To sign out, use **Sign Out** in the admin sidebar.
 
 ### WhatsApp Order Integration
 

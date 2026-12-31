@@ -22,8 +22,8 @@ interface WatchConfig {
 
 /** Procedural luxury watch rendered with Three.js — drag to rotate, auto-rotates. */
 export function Watch3D({
-  dialColor = '#1c1b17',
-  goldColor = '#cda043',
+  dialColor = '#1d1a15',
+  goldColor = '#c9a15e',
   strapColor = '#513f24',
   className = '',
   autoRotate = true,

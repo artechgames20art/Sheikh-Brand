@@ -132,11 +132,11 @@ export function Hero() {
               initial={{ opacity: 0, y: 46 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 1.1, delay: 0.65, ease: [0.22, 1, 0.36, 1] }}
-              className="font-serif text-5xl leading-[1.02] text-charcoal-900 sm:text-6xl md:text-7xl"
+              className="font-serif text-6xl leading-[0.98] tracking-tight text-charcoal-900 sm:text-7xl md:text-8xl"
             >
               ELEVATE YOUR
               <br />
-              <span className="bg-gold-gradient bg-clip-text text-transparent"> STYLE.</span>
+              <span className="gold-shimmer-text">STYLE.</span>
             </motion.h1>
 
             <motion.p

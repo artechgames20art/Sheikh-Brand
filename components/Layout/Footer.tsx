@@ -25,6 +25,7 @@ const FOOTER_LINKS = [
       { label: 'Exclusive Collection', href: '/collections/exclusive' },
       { label: 'FAQ', href: '/faq' },
       { label: 'Contact', href: '/contact' },
+      { label: 'Admin Dashboard', href: '/admin' },
     ],
   },
 ];

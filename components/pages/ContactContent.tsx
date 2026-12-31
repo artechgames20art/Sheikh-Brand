@@ -68,7 +68,7 @@ export function ContactContent() {
                   className="absolute inset-0 opacity-70"
                   style={{
                     backgroundImage:
-                      'repeating-linear-gradient(0deg, rgba(205,160,67,0.25) 0 1px, transparent 1px 44px), repeating-linear-gradient(90deg, rgba(205,160,67,0.25) 0 1px, transparent 1px 44px)',
+                      'repeating-linear-gradient(0deg, rgba(201,161,94,0.3) 0 1px, transparent 1px 44px), repeating-linear-gradient(90deg, rgba(201,161,94,0.3) 0 1px, transparent 1px 44px)',
                   }}
                 />
                 <div className="relative flex items-center gap-3">
