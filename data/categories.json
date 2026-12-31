@@ -1,0 +1,14 @@
+[
+  {
+    "id": "cat-watches",
+    "name": "Watches",
+    "slug": "watches",
+    "description": "Precision-crafted timepieces forged from the finest materials — the heart of the SHEIKH BRAND legacy."
+  },
+  {
+    "id": "cat-premium-accessories",
+    "name": "Premium Accessories",
+    "slug": "premium-accessories",
+    "description": "Finishing touches that complete the statement — leather, gold and craftsmanship in every detail."
+  }
+]
