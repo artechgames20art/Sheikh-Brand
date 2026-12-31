@@ -1,0 +1,232 @@
+{
+ "p1-heritage-gold-front": {
+  "path": "/assets/rail/cut/p1-heritage-gold-front.png",
+  "w": 665,
+  "h": 672
+ },
+ "p1-heritage-gold-back": {
+  "path": "/assets/rail/cut/p1-heritage-gold-back.png",
+  "w": 706,
+  "h": 828
+ },
+ "p1-heritage-gold-front-half": {
+  "path": "/assets/rail/cut/p1-heritage-gold-front-half.png",
+  "w": 665,
+  "h": 672
+ },
+ "p2-royal-champagne-front": {
+  "path": "/assets/rail/cut/p2-royal-champagne-front.png",
+  "w": 598,
+  "h": 898
+ },
+ "p2-royal-champagne-back": {
+  "path": "/assets/rail/cut/p2-royal-champagne-back.png",
+  "w": 798,
+  "h": 1198
+ },
+ "p2-royal-champagne-front-half": {
+  "path": "/assets/rail/cut/p2-royal-champagne-front-half.png",
+  "w": 598,
+  "h": 898
+ },
+ "p3-skeleton-genesis-front": {
+  "path": "/assets/rail/cut/p3-skeleton-genesis-front.png",
+  "w": 598,
+  "h": 898
+ },
+ "p3-skeleton-genesis-back": {
+  "path": "/assets/rail/cut/p3-skeleton-genesis-back.png",
+  "w": 798,
+  "h": 1198
+ },
+ "p3-skeleton-genesis-front-half": {
+  "path": "/assets/rail/cut/p3-skeleton-genesis-front-half.png",
+  "w": 598,
+  "h": 898
+ },
+ "p4-heritage-wallet-front": {
+  "path": "/assets/rail/cut/p4-heritage-wallet-front.png",
+  "w": 898,
+  "h": 748
+ },
+ "p4-heritage-wallet-back": {
+  "path": "/assets/rail/cut/p4-heritage-wallet-back.png",
+  "w": 1198,
+  "h": 998
+ },
+ "p4-heritage-wallet-front-half": {
+  "path": "/assets/rail/cut/p4-heritage-wallet-front-half.png",
+  "w": 898,
+  "h": 748
+ },
+ "p5-noir-black-front": {
+  "path": "/assets/rail/cut/p5-noir-black-front.png",
+  "w": 598,
+  "h": 898
+ },
+ "p5-noir-black-back": {
+  "path": "/assets/rail/cut/p5-noir-black-back.png",
+  "w": 798,
+  "h": 1198
+ },
+ "p5-noir-black-front-half": {
+  "path": "/assets/rail/cut/p5-noir-black-front-half.png",
+  "w": 598,
+  "h": 898
+ },
+ "p6-celestial-steel-front": {
+  "path": "/assets/rail/cut/p6-celestial-steel-front.png",
+  "w": 598,
+  "h": 898
+ },
+ "p6-celestial-steel-back": {
+  "path": "/assets/rail/cut/p6-celestial-steel-back.png",
+  "w": 798,
+  "h": 1198
+ },
+ "p6-celestial-steel-front-half": {
+  "path": "/assets/rail/cut/p6-celestial-steel-front-half.png",
+  "w": 598,
+  "h": 898
+ },
+ "p7-chronograph-majesty-front": {
+  "path": "/assets/rail/cut/p7-chronograph-majesty-front.png",
+  "w": 748,
+  "h": 898
+ },
+ "p7-chronograph-majesty-back": {
+  "path": "/assets/rail/cut/p7-chronograph-majesty-back.png",
+  "w": 998,
+  "h": 1198
+ },
+ "p7-chronograph-majesty-front-half": {
+  "path": "/assets/rail/cut/p7-chronograph-majesty-front-half.png",
+  "w": 748,
+  "h": 898
+ },
+ "p8-classic-rose-front": {
+  "path": "/assets/rail/cut/p8-classic-rose-front.png",
+  "w": 598,
+  "h": 898
+ },
+ "p8-classic-rose-back": {
+  "path": "/assets/rail/cut/p8-classic-rose-back.png",
+  "w": 798,
+  "h": 1198
+ },
+ "p8-classic-rose-front-half": {
+  "path": "/assets/rail/cut/p8-classic-rose-front-half.png",
+  "w": 598,
+  "h": 898
+ },
+ "p9-explorer-field-front": {
+  "path": "/assets/rail/cut/p9-explorer-field-front.png",
+  "w": 598,
+  "h": 898
+ },
+ "p9-explorer-field-back": {
+  "path": "/assets/rail/cut/p9-explorer-field-back.png",
+  "w": 798,
+  "h": 1198
+ },
+ "p9-explorer-field-front-half": {
+  "path": "/assets/rail/cut/p9-explorer-field-front-half.png",
+  "w": 598,
+  "h": 898
+ },
+ "p10-aurora-sunglasses-front": {
+  "path": "/assets/rail/cut/p10-aurora-sunglasses-front.png",
+  "w": 898,
+  "h": 598
+ },
+ "p10-aurora-sunglasses-back": {
+  "path": "/assets/rail/cut/p10-aurora-sunglasses-back.png",
+  "w": 1198,
+  "h": 798
+ },
+ "p10-aurora-sunglasses-front-half": {
+  "path": "/assets/rail/cut/p10-aurora-sunglasses-front-half.png",
+  "w": 898,
+  "h": 598
+ },
+ "p11-ember-cufflinks-front": {
+  "path": "/assets/rail/cut/p11-ember-cufflinks-front.png",
+  "w": 898,
+  "h": 753
+ },
+ "p11-ember-cufflinks-back": {
+  "path": "/assets/rail/cut/p11-ember-cufflinks-back.png",
+  "w": 1198,
+  "h": 1004
+ },
+ "p11-ember-cufflinks-front-half": {
+  "path": "/assets/rail/cut/p11-ember-cufflinks-front-half.png",
+  "w": 898,
+  "h": 753
+ },
+ "p12-luxury-pen-front": {
+  "path": "/assets/rail/cut/p12-luxury-pen-front.png",
+  "w": 194,
+  "h": 808
+ },
+ "p12-luxury-pen-back": {
+  "path": "/assets/rail/cut/p12-luxury-pen-back.png",
+  "w": 464,
+  "h": 1598
+ },
+ "p12-luxury-pen-front-half": {
+  "path": "/assets/rail/cut/p12-luxury-pen-front-half.png",
+  "w": 194,
+  "h": 808
+ },
+ "m1-front": {
+  "path": "/assets/rail/cut/m1-front.png",
+  "w": 1022,
+  "h": 1534
+ },
+ "m1-back": {
+  "path": "/assets/rail/cut/m1-back.png",
+  "w": 1022,
+  "h": 1534
+ },
+ "m2-front": {
+  "path": "/assets/rail/cut/m2-front.png",
+  "w": 1022,
+  "h": 1534
+ },
+ "m2-back": {
+  "path": "/assets/rail/cut/m2-back.png",
+  "w": 1022,
+  "h": 1534
+ },
+ "m3-front": {
+  "path": "/assets/rail/cut/m3-front.png",
+  "w": 1022,
+  "h": 1534
+ },
+ "m3-back": {
+  "path": "/assets/rail/cut/m3-back.png",
+  "w": 1022,
+  "h": 1534
+ },
+ "tote": {
+  "path": "/assets/rail/cut/tote.png",
+  "w": 1143,
+  "h": 1372
+ },
+ "bunch-1": {
+  "path": "/assets/rail/cut/bunch-1.png",
+  "w": 1534,
+  "h": 1022
+ },
+ "bunch-2": {
+  "path": "/assets/rail/cut/bunch-2.png",
+  "w": 1534,
+  "h": 1022
+ },
+ "bunch-3": {
+  "path": "/assets/rail/cut/bunch-3.png",
+  "w": 1534,
+  "h": 1022
+ }
+}
