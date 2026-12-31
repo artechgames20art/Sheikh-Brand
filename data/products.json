@@ -1,0 +1,815 @@
+[
+  {
+    "id": "p-heritage-gold",
+    "name": "SHEIKH Heritage Gold",
+    "slug": "sheikh-heritage-gold",
+    "category": "watches",
+    "shortDescription": "The flagship timepiece — champagne gold case with an open-heart movement.",
+    "description": "The SHEIKH Heritage Gold is the signature statement of the house. A perfectly proportioned champagne gold case frames a sunburst champagne dial, while the open-heart movement reveals the meticulously finished skeleton rotor at its heart. Every component is engineered, hand-assembled and validated by our master watchmakers to carry the SHEIKH BRAND seal of excellence.",
+    "price": 42900,
+    "compareAtPrice": 49900,
+    "images": [
+      "/images/products/watch-heritage-gold-1.jpg",
+      "/images/products/watch-heritage-gold-2.jpg",
+      "/images/products/watch-heritage-gold-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Champagne Gold",
+        "hex": "#cda043"
+      },
+      {
+        "name": "Noir Black",
+        "hex": "#1c1b17"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic open-heart"
+      },
+      {
+        "label": "Case Material",
+        "value": "18K champagne gold-plated steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "40 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal, anti-reflective"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "50 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Hand-stitched leather"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years international"
+      }
+    ],
+    "featured": true,
+    "isNew": false,
+    "isBestSeller": true,
+    "isExclusive": true,
+    "rating": 4.9,
+    "reviewCount": 214,
+    "stock": 18,
+    "has3D": true,
+    "createdAt": "2025-09-01T10:00:00.000Z",
+    "updatedAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-royal-champagne",
+    "name": "SHEIKH Royal Champagne",
+    "slug": "sheikh-royal-champagne",
+    "category": "watches",
+    "shortDescription": "A dress watch of refined proportions in warm champagne gold.",
+    "description": "The Royal Champagne distills timeless elegance into its purest form. A slim champagne gold case, minimalist sunburst dial and dauphine hands create an effortless evening-to-boardroom silhouette. Discreet, luminous and unmistakably royal.",
+    "price": 38500,
+    "images": [
+      "/images/products/watch-royal-champagne-1.jpg",
+      "/images/products/watch-royal-champagne-2.jpg",
+      "/images/products/watch-royal-champagne-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Champagne Gold",
+        "hex": "#edc67a"
+      },
+      {
+        "name": "Brown Leather",
+        "hex": "#513f24"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic"
+      },
+      {
+        "label": "Case Material",
+        "value": "Champagne gold-plated steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "38 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "30 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Alligator-texture leather"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years international"
+      }
+    ],
+    "featured": true,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "rating": 4.8,
+    "reviewCount": 156,
+    "stock": 24,
+    "has3D": true,
+    "createdAt": "2025-09-05T10:00:00.000Z",
+    "updatedAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-noir-black",
+    "name": "SHEIKH Noir",
+    "slug": "sheikh-noir",
+    "category": "watches",
+    "shortDescription": "Matte black dial meets champagne gold — bold evening elegance.",
+    "description": "SHEIKH Noir is the house's statement of contrast. A deep matte black dial set within a polished champagne gold case creates a striking, masculine aesthetic, balanced by luminous gold indices that read clearly in any light.",
+    "price": 36900,
+    "images": [
+      "/images/products/watch-noir-black-1.jpg",
+      "/images/products/watch-noir-black-2.jpg",
+      "/images/products/watch-noir-black-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Noir Black",
+        "hex": "#1c1b17"
+      },
+      {
+        "name": "Champagne Gold",
+        "hex": "#cda043"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic"
+      },
+      {
+        "label": "Case Material",
+        "value": "Gold-plated steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "40 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "50 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Black leather"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years international"
+      }
+    ],
+    "featured": false,
+    "isNew": false,
+    "isBestSeller": true,
+    "isExclusive": false,
+    "rating": 4.7,
+    "reviewCount": 189,
+    "stock": 30,
+    "has3D": true,
+    "createdAt": "2025-09-10T10:00:00.000Z",
+    "updatedAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-celestial-steel",
+    "name": "SHEIKH Celestial Steel",
+    "slug": "sheikh-celestial-steel",
+    "category": "watches",
+    "shortDescription": "Polished steel elegance with a silver sunburst dial.",
+    "description": "The Celestial Steel brings cool, quiet luxury to the fore. A polished stainless steel case and bracelet pair with a silver sunburst dial for a refined, versatile timepiece that transitions seamlessly from day to night.",
+    "price": 32900,
+    "images": [
+      "/images/products/watch-celestial-steel-1.jpg",
+      "/images/products/watch-celestial-steel-2.jpg",
+      "/images/products/watch-celestial-steel-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Polished Steel",
+        "hex": "#c9ced4"
+      },
+      {
+        "name": "Silver Dial",
+        "hex": "#e8e9ea"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic"
+      },
+      {
+        "label": "Case Material",
+        "value": "Stainless steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "39 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "50 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Steel bracelet"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years international"
+      }
+    ],
+    "featured": false,
+    "isNew": true,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "rating": 4.6,
+    "reviewCount": 64,
+    "stock": 22,
+    "has3D": true,
+    "createdAt": "2025-12-01T10:00:00.000Z",
+    "updatedAt": "2025-12-20T10:00:00.000Z"
+  },
+  {
+    "id": "p-skeleton-gold",
+    "name": "SHEIKH Skeleton Genesis",
+    "slug": "sheikh-skeleton-genesis",
+    "category": "watches",
+    "shortDescription": "A skeleton movement exposed beneath champagne gold — pure horology.",
+    "description": "The Skeleton Genesis is a horological masterpiece. The champagne dial has been opened to reveal the intricate skeleton movement — every bridge, gear and the rotor finished by hand and catching the light in a constant, mechanical dance.",
+    "price": 55000,
+    "images": [
+      "/images/products/watch-skeleton-gold-1.jpg",
+      "/images/products/watch-skeleton-gold-2.jpg",
+      "/images/products/watch-skeleton-gold-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Champagne Gold",
+        "hex": "#cda043"
+      },
+      {
+        "name": "Brown Leather",
+        "hex": "#513f24"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Hand-finished skeleton automatic"
+      },
+      {
+        "label": "Case Material",
+        "value": "Gold-plated steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "41 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal, multi-layer AR"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "30 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Hand-stitched leather"
+      },
+      {
+        "label": "Warranty",
+        "value": "3 years international"
+      }
+    ],
+    "featured": true,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": true,
+    "rating": 4.9,
+    "reviewCount": 92,
+    "stock": 9,
+    "has3D": true,
+    "createdAt": "2025-10-15T10:00:00.000Z",
+    "updatedAt": "2025-12-18T10:00:00.000Z"
+  },
+  {
+    "id": "p-classic-rose",
+    "name": "SHEIKH Classic Rose",
+    "slug": "sheikh-classic-rose",
+    "category": "watches",
+    "shortDescription": "Rose gold warmth with a soft pink champagne dial.",
+    "description": "The Classic Rose reimagines warmth and softness in watchmaking. A polished rose gold case embraces a delicate pink champagne dial, creating a timepiece of quiet romance and timeless grace.",
+    "price": 29900,
+    "images": [
+      "/images/products/watch-classic-rose-1.jpg",
+      "/images/products/watch-classic-rose-2.jpg",
+      "/images/products/watch-classic-rose-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Rose Gold",
+        "hex": "#d8a48f"
+      },
+      {
+        "name": "Pink Champagne",
+        "hex": "#eed9c4"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic"
+      },
+      {
+        "label": "Case Material",
+        "value": "Rose gold-plated steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "34 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "30 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Pink leather"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years international"
+      }
+    ],
+    "featured": false,
+    "isNew": true,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "rating": 4.7,
+    "reviewCount": 51,
+    "stock": 16,
+    "has3D": true,
+    "createdAt": "2025-12-10T10:00:00.000Z",
+    "updatedAt": "2025-12-28T10:00:00.000Z"
+  },
+  {
+    "id": "p-explorer-field",
+    "name": "SHEIKH Explorer",
+    "slug": "sheikh-explorer",
+    "category": "watches",
+    "shortDescription": "A rugged field watch refined in champagne gold.",
+    "description": "Built for the journey, finished for the moment. The Explorer pairs a brushed champagne gold case with a matte dial and bold Arabic numerals — a timepiece as ready for the outdoors as it is for the boardroom.",
+    "price": 31500,
+    "images": [
+      "/images/products/watch-explorer-field-1.jpg",
+      "/images/products/watch-explorer-field-2.jpg",
+      "/images/products/watch-explorer-field-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Brushed Gold",
+        "hex": "#b3873a"
+      },
+      {
+        "name": "Tan Strap",
+        "hex": "#c9a06a"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic"
+      },
+      {
+        "label": "Case Material",
+        "value": "Brushed gold-plated steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "40 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "100 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Tan leather"
+      },
+      {
+        "label": "Warranty",
+        "value": "2 years international"
+      }
+    ],
+    "featured": false,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "rating": 4.6,
+    "reviewCount": 78,
+    "stock": 27,
+    "has3D": true,
+    "createdAt": "2025-10-20T10:00:00.000Z",
+    "updatedAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-chronograph-gold",
+    "name": "SHEIKH Chronograph Majesty",
+    "slug": "sheikh-chronograph-majesty",
+    "category": "watches",
+    "shortDescription": "A grand chronograph with champagne sub-dials in solid gold.",
+    "description": "The Chronograph Majesty is engineered for those who measure life in moments. A champagne gold case houses three sub-dials and a tachymeter, blending complex horology with the unmistakable SHEIKH BRAND presence.",
+    "price": 48500,
+    "images": [
+      "/images/products/watch-chronograph-gold-1.jpg",
+      "/images/products/watch-chronograph-gold-2.jpg",
+      "/images/products/watch-chronograph-gold-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Champagne Gold",
+        "hex": "#cda043"
+      },
+      {
+        "name": "Noir Black",
+        "hex": "#1c1b17"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Movement",
+        "value": "Automatic chronograph"
+      },
+      {
+        "label": "Case Material",
+        "value": "Gold-plated steel"
+      },
+      {
+        "label": "Case Diameter",
+        "value": "42 mm"
+      },
+      {
+        "label": "Glass",
+        "value": "Sapphire crystal"
+      },
+      {
+        "label": "Water Resistance",
+        "value": "50 m"
+      },
+      {
+        "label": "Strap",
+        "value": "Leather with deployant clasp"
+      },
+      {
+        "label": "Warranty",
+        "value": "3 years international"
+      }
+    ],
+    "featured": false,
+    "isNew": false,
+    "isBestSeller": true,
+    "isExclusive": true,
+    "rating": 4.8,
+    "reviewCount": 117,
+    "stock": 12,
+    "has3D": true,
+    "createdAt": "2025-11-01T10:00:00.000Z",
+    "updatedAt": "2025-12-22T10:00:00.000Z"
+  },
+  {
+    "id": "p-heritage-wallet",
+    "name": "SHEIKH Heritage Wallet",
+    "slug": "sheikh-heritage-wallet",
+    "category": "premium-accessories",
+    "shortDescription": "Full-grain leather bifold with gold edge stitching.",
+    "description": "The Heritage Wallet is crafted from full-grain cognac leather, hand-finished with champagne gold edge stitching and a brushed gold emblem. Slim, structured and made to age beautifully with every journey.",
+    "price": 9900,
+    "images": [
+      "/images/products/accessory-wallet-1.jpg",
+      "/images/products/accessory-wallet-2.jpg",
+      "/images/products/accessory-wallet-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Cognac",
+        "hex": "#8a4b2a"
+      },
+      {
+        "name": "Black",
+        "hex": "#1c1b17"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Full-grain leather"
+      },
+      {
+        "label": "Dimensions",
+        "value": "11 × 9 cm"
+      },
+      {
+        "label": "Capacity",
+        "value": "8 cards, 2 cash pockets"
+      },
+      {
+        "label": "Emblem",
+        "value": "Brushed gold"
+      },
+      {
+        "label": "Care",
+        "value": "Wipe with a soft dry cloth"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year"
+      }
+    ],
+    "featured": false,
+    "isNew": false,
+    "isBestSeller": true,
+    "isExclusive": false,
+    "rating": 4.8,
+    "reviewCount": 143,
+    "stock": 60,
+    "has3D": false,
+    "createdAt": "2025-09-12T10:00:00.000Z",
+    "updatedAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-aurora-sunglasses",
+    "name": "SHEIKH Aurora Sunglasses",
+    "slug": "sheikh-aurora-sunglasses",
+    "category": "premium-accessories",
+    "shortDescription": "Champagne gold frames with warm amber gradient lenses.",
+    "description": "The Aurora frames are a study in refined sunwear. Polished champagne gold metal frames are paired with warm amber gradient lenses, offering a timeless silhouette with modern UV protection.",
+    "price": 12500,
+    "images": [
+      "/images/products/accessory-sunglasses-1.jpg",
+      "/images/products/accessory-sunglasses-2.jpg",
+      "/images/products/accessory-sunglasses-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Gold / Amber",
+        "hex": "#cda043"
+      },
+      {
+        "name": "Gold / Brown",
+        "hex": "#8a4b2a"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Frame",
+        "value": "Polished gold metal"
+      },
+      {
+        "label": "Lenses",
+        "value": "Gradient UV400"
+      },
+      {
+        "label": "Weight",
+        "value": "22 g"
+      },
+      {
+        "label": "Case",
+        "value": "Included hard case"
+      },
+      {
+        "label": "Care",
+        "value": "Clean with microfibre cloth"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year"
+      }
+    ],
+    "featured": false,
+    "isNew": true,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "rating": 4.6,
+    "reviewCount": 58,
+    "stock": 40,
+    "has3D": false,
+    "createdAt": "2025-12-05T10:00:00.000Z",
+    "updatedAt": "2025-12-26T10:00:00.000Z"
+  },
+  {
+    "id": "p-ember-cufflinks",
+    "name": "SHEIKH Ember Cufflinks",
+    "slug": "sheikh-ember-cufflinks",
+    "category": "premium-accessories",
+    "shortDescription": "Brushed gold cufflinks with a subtle diamond pattern.",
+    "description": "The Ember Cufflinks complete the attire with quiet brilliance. Each brushed champagne gold link is engraved with a subtle diamond pattern — a refined detail for the discerning gentleman.",
+    "price": 7500,
+    "images": [
+      "/images/products/accessory-cufflinks-1.jpg",
+      "/images/products/accessory-cufflinks-2.jpg",
+      "/images/products/accessory-cufflinks-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Brushed Gold",
+        "hex": "#b3873a"
+      },
+      {
+        "name": "Polished Gold",
+        "hex": "#e3b357"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Gold-plated brass"
+      },
+      {
+        "label": "Finish",
+        "value": "Brushed with diamond engraving"
+      },
+      {
+        "label": "Fastening",
+        "value": "Whale-back"
+      },
+      {
+        "label": "Presentation",
+        "value": "Ivory pouch"
+      },
+      {
+        "label": "Care",
+        "value": "Polish gently with a soft cloth"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year"
+      }
+    ],
+    "featured": false,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "rating": 4.7,
+    "reviewCount": 86,
+    "stock": 50,
+    "has3D": false,
+    "createdAt": "2025-09-20T10:00:00.000Z",
+    "updatedAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-heritage-strap",
+    "name": "SHEIKH Heritage Strap",
+    "slug": "sheikh-heritage-strap",
+    "category": "premium-accessories",
+    "shortDescription": "Alligator-texture leather strap with a gold buckle.",
+    "description": "Upgrade any timepiece with the Heritage Strap. Hand-finished alligator-texture leather in cognac is paired with a solid champagne gold buckle for an instant lift in character and comfort.",
+    "price": 4900,
+    "images": [
+      "/images/products/accessory-strap-1.jpg",
+      "/images/products/accessory-strap-2.jpg",
+      "/images/products/accessory-strap-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Cognac",
+        "hex": "#8a4b2a"
+      },
+      {
+        "name": "Black",
+        "hex": "#1c1b17"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Material",
+        "value": "Alligator-texture leather"
+      },
+      {
+        "label": "Length",
+        "value": "20 cm (fits 18–22 cm wrists)"
+      },
+      {
+        "label": "Width",
+        "value": "20 mm"
+      },
+      {
+        "label": "Buckle",
+        "value": "Solid champagne gold"
+      },
+      {
+        "label": "Care",
+        "value": "Condition leather regularly"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year"
+      }
+    ],
+    "featured": false,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": false,
+    "rating": 4.5,
+    "reviewCount": 72,
+    "stock": 70,
+    "has3D": false,
+    "createdAt": "2025-10-01T10:00:00.000Z",
+    "updatedAt": "2025-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "p-luxury-pen",
+    "name": "SHEIKH Luxury Fountain Pen",
+    "slug": "sheikh-luxury-fountain-pen",
+    "category": "premium-accessories",
+    "shortDescription": "A weighted champagne gold fountain pen.",
+    "description": "The SHEIKH fountain pen is a daily ritual of refinement. A weighted champagne gold body balances perfectly in the hand, while the smooth-flowing nib carries your signature with effortless grace.",
+    "price": 14900,
+    "images": [
+      "/images/products/accessory-pen-1.jpg",
+      "/images/products/accessory-pen-2.jpg",
+      "/images/products/accessory-pen-3.jpg"
+    ],
+    "colors": [
+      {
+        "name": "Champagne Gold",
+        "hex": "#cda043"
+      },
+      {
+        "name": "Black",
+        "hex": "#1c1b17"
+      }
+    ],
+    "specs": [
+      {
+        "label": "Body",
+        "value": "Gold-plated brass"
+      },
+      {
+        "label": "Nib",
+        "value": "Medium stainless steel"
+      },
+      {
+        "label": "Ink",
+        "value": "Cartridge / converter"
+      },
+      {
+        "label": "Weight",
+        "value": "32 g"
+      },
+      {
+        "label": "Presentation",
+        "value": "Gift box"
+      },
+      {
+        "label": "Warranty",
+        "value": "1 year"
+      }
+    ],
+    "featured": false,
+    "isNew": false,
+    "isBestSeller": false,
+    "isExclusive": true,
+    "rating": 4.8,
+    "reviewCount": 49,
+    "stock": 35,
+    "has3D": false,
+    "createdAt": "2025-11-15T10:00:00.000Z",
+    "updatedAt": "2025-12-19T10:00:00.000Z"
+  }
+]
