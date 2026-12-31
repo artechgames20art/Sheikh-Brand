@@ -1,0 +1,323 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>SHEIKH BRAND | The Vault</title>
+<meta name="description" content="Luxury timepieces and accessories you take down from the rail, turn over and drop into the tote." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23c9a15e'/%3E%3Ctext x='16' y='24' font-size='22' text-anchor='middle' fill='%23fff' font-family='Georgia,serif' font-weight='bold'%3ES%3C/text%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..700;1,6..96,400..700&family=Manrope:wght@300..800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --bg:#efe8da; --ink:#141210; --accent:#c9a15e; --hover:#3b352c;
+  --hair:rgba(20,18,16,.5);
+  --u:1px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg); color:var(--ink);
+  font-family:'Manrope',sans-serif;
+  font-stretch:125%;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.cap{
+  font-stretch:125%; font-weight:600;
+  font-size:max(11px,calc(11.5 * var(--u)));
+  letter-spacing:.11em; line-height:1.65; text-transform:uppercase;
+}
+.btn{
+  font-family:'Manrope',sans-serif; font-stretch:125%; font-weight:700;
+  font-size:max(11px,calc(12.5 * var(--u)));
+  letter-spacing:.1em; text-transform:uppercase;
+  height:max(32px,calc(50 * var(--u)));
+  background:var(--ink); color:#fff; border:0; cursor:pointer;
+  transition:background .25s;
+}
+.btn:hover{background:var(--hover)}
+.btn.outline{background:transparent; color:var(--ink); border:1px solid var(--ink)}
+.btn.outline:hover{background:var(--ink); color:#fff}
+.btn.accent{background:var(--accent)}
+.btn.accent:hover{background:var(--hover)}
+.size-btn{
+  font-family:'Manrope',sans-serif; font-stretch:115%; font-weight:600;
+  font-size:max(11px,calc(11.5 * var(--u)));
+  letter-spacing:.05em;
+  width:calc(39 * var(--u)); height:calc(36 * var(--u));
+  border:1px solid var(--hair); background:transparent; color:var(--ink);
+  cursor:pointer; transition:background .2s,color .2s;
+}
+.size-btn.on{background:var(--ink); color:#fff; border-color:var(--ink)}
+
+/* ---------- navbar ---------- */
+.nav{
+  position:fixed; top:0; left:0; right:0; z-index:60;
+  height:calc(74 * var(--u)); background:var(--bg);
+  padding:0 calc(45 * var(--u));
+  display:flex; align-items:center; justify-content:space-between;
+}
+.nav .brand{
+  font-family:'Bodoni Moda',serif; font-weight:700;
+  font-size:calc(34 * var(--u)); letter-spacing:-.025em;
+  text-decoration:none; color:var(--ink);
+}
+.nav-right{display:flex; align-items:center; gap:calc(.8em)}
+.tote-chip{
+  display:flex; align-items:center; gap:calc(.8em);
+}
+.tote-count{
+  width:calc(2.1em); height:calc(2.1em); min-width:calc(2.1em);
+  background:var(--accent); color:#fff;
+  display:flex; align-items:center; justify-content:center;
+  font-weight:700; font-size:max(11px,calc(11.5 * var(--u)));
+  font-stretch:125%; letter-spacing:0;
+  transition:transform .35s cubic-bezier(.3,1.6,.5,1);
+}
+.tote-count.pop{transform:scale(1.35)}
+.menu-btn{
+  width:max(28px,calc(34 * var(--u))); height:calc(16 * var(--u));
+  position:relative; background:none; border:0; cursor:pointer;
+  margin-left:calc(34 * var(--u));
+}
+.menu-btn span{
+  position:absolute; left:0; right:0; height:1.5px; background:var(--ink);
+  transition:transform .35s, opacity .35s, top .35s;
+}
+.menu-btn span:nth-child(1){top:0}
+.menu-btn span:nth-child(2){top:calc(8 * var(--u))}
+.menu-btn.open span:nth-child(1){top:calc(8 * var(--u)); transform:rotate(45deg)}
+.menu-btn.open span:nth-child(2){top:calc(8 * var(--u)); transform:rotate(-45deg)}
+.menu-panel{
+  position:fixed; top:calc(74 * var(--u)); right:calc(45 * var(--u));
+  z-index:59; background:var(--ink);
+  padding:calc(18 * var(--u)) calc(28 * var(--u));
+  opacity:0; transform:translateY(-8px); pointer-events:none;
+  transition:opacity .25s, transform .25s;
+}
+.menu-panel.show{opacity:1; transform:translateY(0); pointer-events:auto}
+.menu-panel a{
+  display:block; color:#fff; text-decoration:none;
+  font-stretch:125%; font-weight:700;
+  font-size:max(24px,calc(30 * var(--u)));
+  line-height:1.4; padding:calc(6 * var(--u)) 0;
+  transition:color .2s;
+}
+.menu-panel a:hover{color:#e8d5ae}
+
+/* ---------- cursor label ---------- */
+.cursor-label{
+  position:fixed; z-index:90; pointer-events:none;
+  opacity:0; transition:opacity .2s;
+  background:var(--ink); color:#fff;
+  padding:calc(5 * var(--u)) calc(10 * var(--u));
+  font-stretch:125%; font-weight:600;
+  font-size:max(10px,calc(11 * var(--u)));
+  letter-spacing:.11em; text-transform:uppercase;
+  white-space:nowrap;
+}
+
+/* ---------- sections ---------- */
+.section{position:relative; width:100%; height:100svh; overflow:hidden}
+
+/* ---------- rail ---------- */
+.rail-wrap{position:absolute; inset:0}
+.rail-bar{
+  position:absolute; left:0; right:0;
+  top:calc(152 * var(--u)); height:max(3px,calc(4 * var(--u)));
+  background:linear-gradient(90deg,#b9b6b5,#77787a 45%,#4e5154);
+}
+.rail-group{position:absolute; top:calc(148 * var(--u)); left:0; will-change:transform}
+.hook{
+  position:absolute; left:50%; transform:translateX(-50%);
+  width:calc(6 * var(--u)); height:calc(8 * var(--u));
+  border:1.5px solid #6d6a68; border-bottom:0;
+  border-radius:50% 50% 0 0; background:transparent;
+  margin-top:calc(-8 * var(--u));
+}
+.piece{position:absolute; transform-origin:50% 0; cursor:pointer; will-change:transform}
+.piece canvas{display:block; pointer-events:none}
+.piece.faded{opacity:.2}
+.piece.faded-deep{opacity:.07}
+.rail-bar.dim{opacity:.35}
+
+/* ---------- section texts ---------- */
+.headline{
+  position:absolute; left:50%; transform:translateX(-50%);
+  bottom:calc(34 * var(--u)); width:62%; text-align:center;
+  font-family:'Bodoni Moda',serif; font-weight:700;
+  font-size:calc(196 * var(--u)); line-height:.86; letter-spacing:-.035em;
+  transition:opacity .34s;
+}
+.headline.hide{opacity:0}
+.bottom-left{
+  position:absolute; left:calc(45 * var(--u)); bottom:calc(46 * var(--u));
+  transition:opacity .34s;
+}
+.bottom-left.hide{opacity:0}
+.bottom-right{
+  position:absolute; right:calc(45 * var(--u)); bottom:calc(46 * var(--u));
+  text-align:right; transition:opacity .34s;
+}
+.bottom-right.hide{opacity:0}
+
+/* ---------- details ---------- */
+.details{
+  position:absolute; right:calc(45 * var(--u)); top:calc(174 * var(--u));
+  width:calc(404 * var(--u));
+  opacity:0; pointer-events:none; transition:opacity .32s;
+}
+.details.show{opacity:1; pointer-events:auto}
+.details .d-cat{margin-bottom:calc(12 * var(--u))}
+.details .d-name{
+  font-family:'Bodoni Moda',serif; font-weight:700;
+  font-size:calc(50 * var(--u)); letter-spacing:-.025em;
+  margin:0 0 calc(18 * var(--u)); line-height:1.05;
+}
+.details .d-mat{margin-bottom:calc(20 * var(--u))}
+.details .d-price{
+  font-weight:700; font-size:calc(20 * var(--u));
+  margin:calc(20 * var(--u)) 0;
+}
+.details .d-text{
+  font-size:calc(16 * var(--u)); line-height:1.5;
+  margin-bottom:calc(22 * var(--u));
+}
+.details .d-comp{
+  padding-bottom:calc(10 * var(--u));
+  border-bottom:1px solid var(--hair);
+  margin-bottom:calc(16 * var(--u));
+}
+.details .d-sizes{display:flex; gap:calc(9 * var(--u)); flex-wrap:wrap; margin-bottom:calc(22 * var(--u))}
+.details .d-btns{display:flex; gap:calc(13 * var(--u))}
+.details .d-btns .btn{flex:1.28}
+.details .d-hint{margin-top:calc(16 * var(--u))}
+
+.hang-back{
+  position:absolute; right:calc(45 * var(--u)); top:calc(88 * var(--u));
+  background:none; border:0; cursor:pointer;
+  opacity:0; pointer-events:none; transition:opacity .32s;
+  font-stretch:125%;
+}
+.hang-back.show{opacity:1; pointer-events:auto}
+.hang-back .cap{
+  border-bottom:1.5px solid var(--ink); padding-bottom:calc(3 * var(--u));
+  transition:color .2s, border-color .2s;
+}
+.hang-back:hover .cap{color:var(--accent); border-color:var(--accent)}
+
+/* ---------- tote ---------- */
+.tote-anchor{position:absolute; transform:translateX(-50%); will-change:transform}
+.tote{
+  position:relative; transform-origin:50% 100%;
+  opacity:0; pointer-events:none;
+  transition:opacity .3s;
+}
+.tote.show{opacity:1}
+.tote canvas{position:absolute; left:0; top:0; display:block}
+.tote .t-clothes{position:absolute; left:0; top:0}
+
+/* ---------- section two ---------- */
+#looks{display:flex}
+.stage{
+  position:relative; flex:1; height:100%;
+  width:calc(100% - 635 * var(--u));
+  overflow:hidden;
+}
+.model{position:absolute; bottom:calc(54 * var(--u)); transform-origin:50% 100%}
+.model .shadow{
+  position:absolute; left:50%; bottom:calc(-6 * var(--u));
+  transform:translateX(-50%);
+  width:calc(46 * var(--u)); height:calc(12 * var(--u));
+  background:radial-gradient(ellipse at center, rgba(20,18,16,.18), rgba(20,18,16,0) 70%);
+  border-radius:50%;
+}
+.panel{
+  position:absolute; right:calc(45 * var(--u)); top:calc(112 * var(--u));
+  width:calc(550 * var(--u));
+  bottom:calc(42 * var(--u));
+  display:flex; flex-direction:column;
+}
+.panel .p-cap{margin-bottom:0}
+.panel .p-line{border-top:1px solid var(--hair); margin:calc(14 * var(--u)) 0 calc(16 * var(--u))}
+.panel .cols{display:flex; flex-direction:column; gap:calc(22 * var(--u)); overflow-y:auto}
+.panel .col{cursor:pointer; transition:opacity .2s}
+.panel .col .c-name{
+  font-family:'Bodoni Moda',serif; font-weight:700;
+  font-size:calc(25 * var(--u)); letter-spacing:-.01em;
+  margin-bottom:calc(8 * var(--u));
+  transition:color .2s;
+}
+.panel .col:hover .c-name, .panel .col.active .c-name{color:var(--accent)}
+.panel .col .c-short{
+  font-size:calc(12.5 * var(--u)); line-height:1.55;
+  margin-bottom:calc(10 * var(--u));
+}
+.panel .col .c-price{font-weight:700; font-size:calc(17 * var(--u)); margin-bottom:calc(12 * var(--u))}
+
+@media (max-width:760px){
+  .panel{width:calc(100% - 90 * var(--u)); top:auto; bottom:calc(16 * var(--u)); height:auto; max-height:44svh}
+  .stage{width:100%}
+  .headline{font-size:calc(96 * var(--u)); width:86%}
+}
+</style>
+</head>
+<body id="top">
+
+<nav class="nav">
+  <a class="brand" href="#top">SHEIKH BRAND</a>
+  <div class="nav-right">
+    <div class="tote-chip">
+      <span class="cap">TOTE</span>
+      <span class="tote-count" id="toteCount">4</span>
+    </div>
+    <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span></button>
+  </div>
+</nav>
+<div class="menu-panel" id="menuPanel">
+  <a href="#vault">The Vault</a>
+  <a href="#looks">The Looks</a>
+</div>
+<div class="cursor-label" id="cursorLabel"></div>
+
+<!-- ============ SECTION ONE : THE VAULT ============ -->
+<section id="vault" class="section">
+  <div class="rail-wrap" id="railWrap">
+    <div class="rail-bar" id="railBar"></div>
+    <div class="rail-group" id="railGroup"></div>
+  </div>
+  <h1 class="headline" id="vaultHeadline">THE VAULT</h1>
+  <div class="bottom-left cap" id="vaultBL">
+    EST. LAHORE, 2026<br>THE HOUSE OF SHEIKH
+  </div>
+  <div class="bottom-right cap" id="vaultBR">
+    PICK A PIECE TO LIFT IT CLEAR.<br>
+    TURN IT TO SEE THE MOVEMENT.<br>
+    PULL THE RAIL TO SEE WHAT ELSE.
+  </div>
+  <button class="hang-back" id="hangBack"><span class="cap">HANG IT BACK</span></button>
+  <div class="details" id="details"></div>
+  <div class="tote-anchor" id="tote1Anchor"><div class="tote" id="tote1"></div></div>
+</section>
+
+<!-- ============ SECTION TWO : THE LOOKS ============ -->
+<section id="looks" class="section">
+  <div class="stage" id="stage">
+    <div class="rail-wrap">
+      <div class="rail-bar" id="railBar2"></div>
+      <div class="rail-group" id="railGroup2"></div>
+    </div>
+    <div class="tote-anchor" id="tote2Anchor" style="left:77.5%; bottom:calc(54 * var(--u))"><div class="tote" id="tote2"></div></div>
+  </div>
+  <div class="panel" id="panel">
+    <div class="p-cap">ON THIS WRIST<br>THREE TIMEPIECES · SEEN ON THEM</div>
+    <div class="p-line"></div>
+    <div class="cols" id="cols"></div>
+  </div>
+</section>
+
+<script src="/assets/rail/rail.js"></script>
+</body>
+</html>
