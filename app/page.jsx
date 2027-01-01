@@ -3,7 +3,12 @@
 import Image from "next/image";
 import { useEffect, useMemo, useState } from "react";
 
-const WHATSAPP_NUMBER = process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "";
+const WHATSAPP_NUMBER = (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "923700568670").replace(/[^\d]/g, "");
+
+const waLink = (text) =>
+  WHATSAPP_NUMBER
+    ? `https://wa.me/${WHATSAPP_NUMBER}${text ? `?text=${encodeURIComponent(text)}` : ""}`
+    : "";
 
 const PRODUCTS = [
   {
@@ -233,7 +238,7 @@ export default function Home() {
     const text = buildOrderMessage();
     setOrderText(text);
     if (WHATSAPP_NUMBER) {
-      window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`, "_blank");
+      window.open(waLink(text), "_blank");
       setNotice("Opening WhatsApp — your order is ready to send.");
     } else {
       setNotice("WhatsApp number is not set yet. Copy the order message below and send it to us.");
@@ -520,7 +525,7 @@ export default function Home() {
             <h2 className="h2 serif">Questions, <span className="gold-text">answered.</span></h2>
             <p className="lead">Everything you need to know before you order. Still unsure? Message us on WhatsApp — we reply fast.</p>
             <div className="buy-row">
-              <a className="btn btn-gold" href="#shop"><Icon d={icons.whatsapp} size={18} /> Chat on WhatsApp</a>
+              <a className="btn btn-gold" href={waLink("Assalam-o-Alaikum SHEIKH BRAND! I have a question about your launch collection.")} target="_blank" rel="noopener noreferrer"><Icon d={icons.whatsapp} size={18} /> Chat on WhatsApp</a>
             </div>
           </div>
           <div className="faq-list reveal">
@@ -566,7 +571,7 @@ export default function Home() {
             <div>
               <h4>Contact</h4>
               <p>Order on WhatsApp for the fastest response. Cash on Delivery available across Pakistan.</p>
-              <a className="btn btn-gold" href="#shop"><Icon d={icons.whatsapp} size={18} /> Chat on WhatsApp</a>
+              <a className="btn btn-gold" href={waLink("Assalam-o-Alaikum SHEIKH BRAND! I want to know more about your products.")} target="_blank" rel="noopener noreferrer"><Icon d={icons.whatsapp} size={18} /> Chat on WhatsApp</a>
             </div>
           </div>
           <div className="footer-bottom">
