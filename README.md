@@ -27,10 +27,10 @@ npm start
 Set this environment variable in **Vercel → Settings → Environment Variables**:
 
 ```
-NEXT_PUBLIC_WHATSAPP_NUMBER=923001234567
+NEXT_PUBLIC_WHATSAPP_NUMBER=923700568670
 ```
 
-Until it's set, checkout still works — it shows a copyable order message instead of opening WhatsApp.
+The site currently defaults to **923700568670** (+92 370 0568670), so WhatsApp orders work out of the box. Change the variable to override it.
 
 ## Images
 
