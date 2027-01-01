@@ -3,21 +3,10 @@ node_modules/
 out/
 build/
 dist/
-
-# Runtime data (orders, uploads, sessions) — not committed
-data/orders.json
-data/media/
-data/sessions/
-
-# Logs
 *.log
 npm-debug.log*
-
-# Env
 .env*.local
 .env
-
-# Editor / OS
 .DS_Store
 .vscode/
 .idea/
